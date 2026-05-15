@@ -1,0 +1,44 @@
+# Compiled class files
+*.class
+
+# Maven build output
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+
+# Spring Boot
+spring-pid
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Maven wrapper (optional - uncomment if you want to ignore)
+# .mvn/
+
+# H2 database files (if file-based H2 is used)
+*.mv.db
+*.trace.db
+
+# Package lock files
+package-lock.json
+yarn.lock
